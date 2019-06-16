@@ -1,1 +1,1 @@
-In progress !
+https://docs.google.com/document/d/1pSQLWyKJRkf07LLBgZWcQZoDaZg679WCADGayfKkPBw/edit
