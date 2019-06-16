@@ -1,10 +1,1 @@
-Home<br>
-Services
-* Naturotherapy
-* Massage
-* Beauty Therapy
-* Online Consultations<br>
-Staff<br>
-Gallery<br>
-About Us<br>
-Contact<br>
+https://docs.google.com/document/d/1pSQLWyKJRkf07LLBgZWcQZoDaZg679WCADGayfKkPBw/edit 
