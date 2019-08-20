@@ -10,7 +10,7 @@ Bio: Sara is a nurse for 2 years and works at Caboolture hospital, and has been 
 Name: Anna Davies 
 Work: Teacher 
 Age: 40
-Status:
-Location: 
+Status: Married 
+Location: Caboolture 
 
 Bio: Anna is a Teacher for 20 years and works at Caboolture State High School, has been suffering with weight and depression her sister recommend her to ECCR. 
